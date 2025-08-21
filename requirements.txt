@@ -1,0 +1,4 @@
+webrtcvad
+requests
+srt
+ffmpeg-python
